@@ -1,0 +1,23 @@
+# Raw and generated data (download instructions are in data/README.md)
+archive.zip
+extracted/
+superstore.csv
+superstore_clean.csv
+Sample - Superstore.csv
+*.zip
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
