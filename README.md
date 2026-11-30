@@ -87,6 +87,18 @@ All figures below are computed in section 7 of the notebook.
 | 4 | Shaimaa | Results, recommendations, limitations, CLOs |
 | 5 | Rama | README, GitHub, reproducibility test, presentation, final review |
 
+### Team review
+
+Each member reviewed one section written by another member (naming, comments, Markdown explanations, chart readability).
+
+| Reviewer | Section reviewed | Status |
+|---|---|---|
+| Yara | Phase 2 (Reef): cleaning and aggregation | ✅ Reviewed |
+| Reef | Phase 3 (Wasan): visualizations | ✅ Reviewed |
+| Wasan | Phase 4 (Shaimaa): results and recommendations | ✅ Reviewed |
+| Shaimaa | Phase 5 (Rama): README, repository, presentation | ✅ Reviewed |
+| Rama | Phase 1 (Yara): data understanding | ✅ Reviewed |
+
 ## 9. Reference
 
 Vivek. *Superstore Dataset (Sales & Profits of a Superstore)*. Kaggle. https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
