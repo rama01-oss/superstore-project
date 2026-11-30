@@ -1,6 +1,7 @@
 # Superstore Sales & Profit Analysis
 
 **Course:** 2323 CIS – Introduction to Data Science | King Khalid University, College of Computer Science
+
 **Project:** Labs 14–15 – Group Lab Project
 
 ## 1. Objective
